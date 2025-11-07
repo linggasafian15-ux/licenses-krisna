@@ -1,0 +1,12 @@
+{
+  "pesugihan-ux-001": {
+    "hwid": "3c0a330a9f7bdf48f191",
+    "active": true,
+    "expires": "2027-12-31"
+  },
+  "inggasafian15-ux-002": {
+    "hwid": "PUT_HWID_2",
+    "active": true,
+    "expires": "2026-12-31"
+  }
+}
